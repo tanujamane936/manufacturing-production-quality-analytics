@@ -1,4 +1,4 @@
-# manufacturing-production-quality-analytics# 🏭 Manufacturing Production & Quality Analytics
+🏭 Manufacturing Production & Quality Analytics
 
 End-to-end data engineering project on **Databricks**. It turns 4 raw manufacturing CSV files into business insights using the Medallion Architecture.
 
